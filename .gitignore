@@ -1,0 +1,8 @@
+# Never commit ROMs or save files
+*.gb
+*.gbc
+*.sav
+*.srm
+*.state
+.DS_Store
+Thumbs.db
